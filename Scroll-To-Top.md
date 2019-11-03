@@ -73,3 +73,14 @@ function LongContent() {
   </ScrollRestoration>
 </Router>
 ```
+
+# Blocked Updates
+
+```js
+// before
+export default connect(mapStateToProps)(Something)
+
+// after
+import { withRouter } from 'react-router-dom'
+export default withRouter(connect(mapStateToProps)(Something))
+```
